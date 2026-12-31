@@ -1,0 +1,7 @@
+# Local Worker secrets. Copy to .dev.vars for local dev only.
+# Never commit .dev.vars. Production secrets live in Cloudflare:
+#   bunx wrangler secret put RESEND_API_KEY
+#   bunx wrangler secret put ADMIN_SETUP_KEY
+RESEND_API_KEY=
+ADMIN_SETUP_KEY=
+CONTACT_IP_SALT=karsit-local-dev
