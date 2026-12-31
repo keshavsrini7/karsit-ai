@@ -111,7 +111,7 @@ export function Industries({ onContact }: { onContact: (details: ContactRequest)
   const [secondary, setSecondary] = useState<Industry[]>(industries.secondaryItems)
   useEffect(() => { if (rows.length) { const split = splitIndustries(rows); if (split.primary.length) setPrimary(split.primary); if (split.secondary.length) setSecondary(split.secondary) } }, [rows])
   return (
-    <section id="industries" className="scroll-mt-24 border-t border-line py-14 sm:py-16">
+    <section id="industries" className="scroll-mt-24 py-14 sm:py-16">
       <Container>
         <SectionHeading
           eyebrow={industries.eyebrow}

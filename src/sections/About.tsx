@@ -43,7 +43,7 @@ function FounderPortrait() {
 
 export function About() {
   return (
-    <section id="about" className="scroll-mt-24 border-t border-line py-14 sm:py-16">
+    <section id="about" className="scroll-mt-24 py-14 sm:py-16">
       <Container>
         <div className="grid gap-10 lg:grid-cols-[0.78fr_1.22fr] lg:gap-14">
           <div className="min-w-0">

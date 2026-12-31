@@ -14,7 +14,7 @@ function FadeIn({ delay = 0, children, className }: { delay?: number; children: 
 
 export function Hero() {
   return (
-    <section id="top" className="relative overflow-hidden border-b border-line bg-surface-2/60">
+    <section id="top" className="relative overflow-hidden bg-surface-2/60">
       <div
         aria-hidden
         className="pointer-events-none absolute inset-0 bg-[radial-gradient(900px_420px_at_85%_-10%,rgb(22_99_199/0.1),transparent)]"

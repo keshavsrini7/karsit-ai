@@ -9,7 +9,7 @@ const icons = [UserCheck, Compass, FileCheck, Target, KeyRound]
 
 export function WhyUs() {
   return (
-    <section id="why" className="scroll-mt-24 border-t border-line py-14 sm:py-16">
+    <section id="why" className="scroll-mt-24 py-14 sm:py-16">
       <Container>
         <SectionHeading eyebrow={why.eyebrow} title={why.title} description={why.description} align="left" />
         <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
