@@ -19,7 +19,7 @@ export function Hero() {
         aria-hidden
         className="pointer-events-none absolute inset-0 bg-[radial-gradient(900px_420px_at_85%_-10%,rgb(22_99_199/0.1),transparent)]"
       />
-      <Container className="relative pb-16 pt-32 sm:pb-24 sm:pt-44">
+      <Container className="relative pb-16 pt-28 sm:pb-24 sm:pt-44">
         <div className="grid items-center gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
           <div>
             <FadeIn>

@@ -1023,13 +1023,13 @@ export function AdminApp() {
 
       <Container className="grid gap-6 py-6 lg:grid-cols-[220px_1fr]">
         <nav aria-label="Admin sections" className="h-fit rounded-[14px] border border-line bg-surface p-2">
-          <ul className="flex flex-col gap-1">
+          <ul className="flex flex-row gap-1 overflow-x-auto lg:flex-col">
             {TABS.map((item) => (
-              <li key={item.key}>
+              <li key={item.key} className="shrink-0 lg:shrink">
                 <button
                   type="button"
                   onClick={() => setTab(item.key)}
-                  className={`w-full rounded-[10px] px-3 py-2 text-left text-sm ${tab === item.key ? 'bg-accent font-medium text-white' : 'text-fg hover:bg-surface-2'}`}
+                  className={`w-full whitespace-nowrap rounded-[10px] px-3 py-2 text-left text-sm ${tab === item.key ? 'bg-accent font-medium text-white' : 'text-fg hover:bg-surface-2'}`}
                 >
                   {item.label}
                 </button>

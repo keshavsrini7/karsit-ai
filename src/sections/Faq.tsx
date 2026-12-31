@@ -60,7 +60,7 @@ export function Faq() {
                       </span>
                       <span
                         className={cx(
-                          'depth relative grid size-7 shrink-0 place-items-center rounded-[9px] text-muted transition-transform duration-300',
+                          'depth relative grid size-9 shrink-0 place-items-center rounded-[9px] text-muted transition-transform duration-300',
                           isOpen && 'rotate-45 text-accent',
                         )}
                       >

@@ -23,7 +23,7 @@ export function Footer() {
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-[1.4fr_0.85fr_0.95fr_1.15fr]">
           <div>
             <a href="#top" aria-label="KARSIT AI — home" className="inline-block">
-              <img src="/logo-full.png" alt="KARSIT AI" width={160} height={134} className="h-[104px] w-auto" />
+              <img src="/logo-full.png" alt="KARSIT AI" width={160} height={134} className="h-[72px] w-auto sm:h-[104px]" />
             </a>
             <p className="mt-4 max-w-xs text-[14px] leading-relaxed text-muted">{footer.blurb}</p>
             <p className="mt-2 text-[13px] text-muted">{brand.tagline}</p>
