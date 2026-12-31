@@ -4,12 +4,8 @@ import { Button } from '../components/Button'
 import { Container } from '../components/Container'
 import { brand, hero, services } from '../content'
 
-function FadeIn({ delay = 0, children, className }: { delay?: number; children: React.ReactNode; className?: string }) {
-  return (
-    <div className={`soft-in ${className ?? ''}`} style={{ animationDelay: `${delay}ms` }}>
-      {children}
-    </div>
-  )
+function FadeIn({ children, className }: { delay?: number; children: React.ReactNode; className?: string }) {
+  return <div className={className ?? ''}>{children}</div>
 }
 
 export function Hero() {
