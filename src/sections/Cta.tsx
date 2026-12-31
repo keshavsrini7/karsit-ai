@@ -179,7 +179,7 @@ export function Cta({ request }: { request: RequestWithId | null }) {
     [fieldErrors[field] ? `contact-${field}-error` : null, extra].filter(Boolean).join(' ') || undefined
 
   return (
-    <section id="contact" className="scroll-mt-24 py-12 sm:py-16">
+    <section id="contact" className="scroll-mt-24 py-8 sm:py-10">
       <Container>
         <Reveal>
           <div className="depth relative overflow-hidden rounded-[28px] bg-surface-2 px-5 py-10 shadow-glow sm:px-10 sm:py-12 lg:px-14 lg:py-14">

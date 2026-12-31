@@ -6,7 +6,7 @@ import { sprint, type ContactRequest } from '../content'
 
 export function ClaritySprint({ onContact }: { onContact: (details: ContactRequest) => void }) {
   return (
-    <section id="sprint" className="scroll-mt-24 py-14 sm:py-16">
+    <section id="sprint" className="scroll-mt-24 py-8 sm:py-10">
       <Container>
         <Reveal>
           <div className="depth relative overflow-hidden rounded-[28px] bg-[#0a1a2f] p-6 text-white shadow-glow sm:p-10 lg:p-12">

@@ -15,7 +15,7 @@ export function Capabilities({ onContact }: { onContact: (details: ContactReques
   const [items, setItems] = useState(capabilities.items)
   useEffect(() => { if (rows.length) setItems(mapCapabilities(rows)) }, [rows])
   return (
-    <section id="capabilities" className="scroll-mt-24 py-14 sm:py-16">
+    <section id="capabilities" className="scroll-mt-24 py-8 sm:py-10">
       <Container>
         <SectionHeading
           eyebrow={capabilities.eyebrow}

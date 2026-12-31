@@ -18,7 +18,7 @@ export function Faq() {
   useEffect(() => { if (rows.length) setItems(mapFaqs(rows)) }, [rows])
 
   return (
-    <section id="faq" className="scroll-mt-24 py-14 sm:py-16">
+    <section id="faq" className="scroll-mt-24 py-8 sm:py-10">
       <Container>
         <div className="grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-14">
           <div>

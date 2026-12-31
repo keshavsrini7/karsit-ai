@@ -8,7 +8,7 @@ import { process } from '../content'
 
 export function Process() {
   return (
-    <section id="process" className="scroll-mt-24 py-14 sm:py-16">
+    <section id="process" className="scroll-mt-24 py-8 sm:py-10">
       <Container>
         <SectionHeading eyebrow={process.eyebrow} title={process.title} description={process.description} align="left" />
 

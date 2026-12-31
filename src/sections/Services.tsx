@@ -28,7 +28,7 @@ export function Services({ onContact }: { onContact: (details: ContactRequest) =
   useEffect(() => { if (rows.length) setItems(mapServices(rows)) }, [rows])
   const liveTitleByKey = Object.fromEntries(items.map((item) => [item.key, item])) as Record<ServiceKey, Service>
   return (
-    <section id="services" className="scroll-mt-24 py-14 sm:py-16">
+    <section id="services" className="scroll-mt-24 py-8 sm:py-10">
       <Container>
         <SectionHeading
           eyebrow={services.eyebrow}
