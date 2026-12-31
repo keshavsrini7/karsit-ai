@@ -84,7 +84,7 @@ export function Hero() {
                   {hero.card.badge}
                 </span>
               </div>
-              <ul className="mt-5 divide-y divide-line">
+              <ul className="mt-5">
                 {services.items.map((item, i) => (
                   <li key={item.key}>
                     <a href={`#${item.anchor}`} className="group flex items-center gap-3.5 py-3.5">
