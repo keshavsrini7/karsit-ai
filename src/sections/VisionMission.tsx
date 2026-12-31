@@ -7,7 +7,7 @@ import { vision } from '../content'
 
 export function VisionMission() {
   return (
-    <section id="vision" className="scroll-mt-24 bg-surface-2/60 py-14 sm:py-16">
+    <section id="vision" className="scroll-mt-24 py-14 sm:py-16">
       <Container>
         <SectionHeading eyebrow={vision.eyebrow} title={vision.title} description={vision.description} align="left" />
 
