@@ -105,11 +105,14 @@ export function ArticlePage({ slug }: { slug: string }) {
               ) : null}
               {article.featured_image ? (
                 <div className="depth mt-8 overflow-hidden rounded-card bg-surface shadow-glow">
-                  <img src={article.featured_image} alt="" className="w-full object-cover" loading="lazy" />
+                  <img src={article.featured_image} alt={article.title} className="w-full object-cover" loading="lazy" />
                 </div>
               ) : null}
               <div className="depth mt-8 space-y-5 rounded-card bg-surface p-6 shadow-glow sm:p-9">
-                {article.content.split(/\n\s*\n/).map(
+                {article.content
+                  .replace(/\\n/g, '\n')
+                  .split(/\n\s*\n/)
+                  .map(
                   (paragraph, i) =>
                     paragraph.trim() && (
                       <p key={i} className="whitespace-pre-wrap text-[15.5px] leading-[1.8] text-muted">

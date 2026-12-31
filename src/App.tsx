@@ -63,11 +63,45 @@ function HomePage() {
   )
 }
 
+function NotFoundPage() {
+  return (
+    <div className="flex min-h-screen flex-col bg-bg">
+      <main id="main" className="flex flex-1 items-center justify-center px-4 py-16">
+        <div className="max-w-md text-center">
+          <p className="text-[12px] font-semibold uppercase tracking-[0.18em] text-accent">404</p>
+          <h1 className="mt-3 text-[32px] font-semibold tracking-[-0.03em] text-fg">Page not found.</h1>
+          <p className="mt-3 text-[15px] leading-relaxed text-muted">
+            This page may have been moved or does not exist. Use the links below to continue.
+          </p>
+          <div className="mt-6 flex flex-col justify-center gap-3 sm:flex-row">
+            <a
+              href="/"
+              className="inline-flex h-11 items-center justify-center rounded-control bg-accent px-5 text-[14px] font-semibold text-white transition-colors hover:bg-accent/90"
+            >
+              Go to homepage
+            </a>
+            <a
+              href="/insights"
+              className="inline-flex h-11 items-center justify-center rounded-control border border-line bg-surface px-5 text-[14px] font-semibold text-fg transition-colors hover:bg-surface-2"
+            >
+              Read Insights
+            </a>
+          </div>
+          <p className="mt-5 text-[13px] text-faint">
+            Need help? Email <a href="mailto:sales@karsitai.com" className="font-medium text-accent hover:text-fg">sales@karsitai.com</a>
+          </p>
+        </div>
+      </main>
+    </div>
+  )
+}
+
 export function App() {
   const path = window.location.pathname.replace(/\/+$/, '')
   if (path === '/privacy') return <PrivacyPage />
   if (path === '/admin') return <AdminApp />
   if (path === '/insights') return <InsightsPage />
   if (path.startsWith('/insights/')) return <ArticlePage slug={path.slice('/insights/'.length)} />
-  return <HomePage />
+  if (path === '') return <HomePage />
+  return <NotFoundPage />
 }

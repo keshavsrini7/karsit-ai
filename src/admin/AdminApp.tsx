@@ -988,6 +988,14 @@ export function AdminApp() {
     void refreshMe()
   }, [refreshMe])
 
+  useEffect(() => {
+    const previousTitle = document.title
+    document.title = 'Admin — KARSIT AI'
+    return () => {
+      document.title = previousTitle
+    }
+  }, [])
+
   async function logout() {
     await api('/api/admin/logout', { method: 'POST' }).catch(() => null)
     setAdmin(null)

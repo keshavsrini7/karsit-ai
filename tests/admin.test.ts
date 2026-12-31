@@ -2,7 +2,11 @@ import { expect, test } from 'bun:test'
 import app from '../src/worker/index'
 
 test('admin routes reject unauthenticated access', async () => {
-  for (const route of ['/api/admin/me', '/api/admin/analytics', '/api/admin/enquiries', '/api/admin/services', '/api/admin/settings', '/api/admin/media']) {
+  // /api/admin/me returns 200 with admin null when signed out (no console noise).
+  const me = await app.request('https://example.test/api/admin/me')
+  expect(me.status).toBe(200)
+  expect(await me.json()).toEqual({ ok: true, admin: null })
+  for (const route of ['/api/admin/analytics', '/api/admin/enquiries', '/api/admin/services', '/api/admin/settings', '/api/admin/media']) {
     const response = await app.request(`https://example.test${route}`)
     expect([401, 503]).toContain(response.status)
   }

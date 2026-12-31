@@ -94,7 +94,7 @@ export function InsightsPage() {
                     >
                       {article.featured_image ? (
                         <span className="block h-44 w-full overflow-hidden bg-surface-2">
-                          <img src={article.featured_image} alt="" loading="lazy" className="size-full object-cover" />
+                          <img src={article.featured_image} alt={article.title} loading="lazy" className="size-full object-cover" />
                         </span>
                       ) : null}
                       <span className="flex flex-1 flex-col p-6">

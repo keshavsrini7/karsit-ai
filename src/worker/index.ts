@@ -509,7 +509,8 @@ app.post('/api/admin/logout', async (c) => {
 
 app.get('/api/admin/me', async (c) => {
   const admin = await adminGuard(c as never)
-  if (!admin) return c.json({ error: 'Not signed in.' }, 401)
+  // Return 200 with no admin when signed out so the login page does not log a console error.
+  if (!admin) return c.json({ ok: true, admin: null })
   return c.json({ ok: true, admin })
 })
 

@@ -221,7 +221,7 @@ export const sprint = {
   interest: 'Technology Clarity Sprint',
   note: 'Scope and fee for the sprint are agreed in writing before work begins.',
   message:
-    'Hi KARSIT AI,\n\nI would like to start with a Technology Assessment (Karsit Technology Clarity Sprint).\n\nWhere we are today:\n\nWhat we need clarity on:\n\nTimeline:\n',
+    'Hi KARSIT AI,\n\nI would like to start with a Technology Assessment (Karsit Technology Clarity Sprint).\n\nWhere we are today:\n\nWhat we need clarity on:\n\nTimeline: '
 }
 
 export type CapabilityKey = 'security' | 'offline' | 'documents' | 'vision'
@@ -613,7 +613,6 @@ export const privacy = {
         'Enquiries submitted through this website are stored in a Cloudflare D1 database and access is restricted to authorised company personnel.',
         'Email notifications, when enabled, are delivered through a third-party email delivery provider.',
         'We use reasonable technical and organisational safeguards, including encrypted connections (HTTPS), input validation and spam protection. No method of transmission or storage is completely secure.',
-        'Current providers: Cloudflare (hosting, database and delivery) and Resend (email delivery for enquiry alerts).'
       ],
     },
     {
